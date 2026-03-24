@@ -1,0 +1,86 @@
+/* comment */
+*{
+    margin:0
+}
+.charm-regular {
+  font-family: "Charm", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.charm-bold {
+  font-family: "Charm", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 16px;
+}
+h1,h2,h3,h4,h5,h6{
+    font-size: 16px;
+    font-weight: normal;
+}
+a{
+    color:rgb(12, 34, 46);
+    text-decoration: none;
+}
+img {
+    width: 100%;
+
+}
+/* end of reset */
+body{
+    max-width: 900px;
+    border: 1px solid black;
+    margin: 0px auto 0px auto;
+}
+header{
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+}
+main{
+    max-width: 900px;
+    margin: 0px auto 0px auto;
+    border: 1px solid #db85fd;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+article{
+    width: 200px;
+    background-color: antiquewhite;
+    padding: 20px;
+    text-align: center;
+    margin: 20px;
+    box-shadow: 2px 2px 10px;
+    /* box-shadow creates a drop shadow on image */
+
+}
+h1{
+    color:#db85fd;
+    font-size: 30px;
+    font-family: "charm";
+    font-weight:128px;
+    text-align: center;
+    text-wrap: 20px;
+    font-size: 70px;
+    font-weight: bold;
+}
+h2{
+    color: black;
+}
+h3{
+    font-size: 32px;
+    text-transform: uppercase;
+    font-weight: 90px;
+
+
+}
+img{
+    margin: 10px 0px 10px 0px;
+    border-radius: 10px;
+
+}
